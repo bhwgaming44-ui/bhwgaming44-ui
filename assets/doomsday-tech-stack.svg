@@ -21,20 +21,18 @@
     </filter>
     <style>
       .heading { font-family: 'Segoe UI', monospace; font-weight: 800; font-size: 14px; letter-spacing: 3.5px; fill: #4ade80; }
-      .label { font-family: 'Segoe UI', sans-serif; font-weight: 700; font-size: 14px; fill: #ecfdf5; }
-      .sublabel { font-family: 'Segoe UI', monospace; font-weight: 600; font-size: 10.5px; fill: #86efac; fill-opacity: 0.85; }
-      .f1 { animation: floatA 3.4s ease-in-out infinite; }
-      .f2 { animation: floatA 3.4s ease-in-out infinite 0.35s; }
-      .f3 { animation: floatA 3.4s ease-in-out infinite 0.7s; }
-      .f4 { animation: floatA 3.4s ease-in-out infinite 1.05s; }
-      .f5 { animation: floatB 3.6s ease-in-out infinite 0.2s; }
-      .f6 { animation: floatB 3.6s ease-in-out infinite 0.55s; }
-      .f7 { animation: floatB 3.6s ease-in-out infinite 0.9s; }
-      .f8 { animation: floatB 3.6s ease-in-out infinite 1.25s; }
-      .spin-atom { transform-origin: 0px 0px; animation: spin360 7s linear infinite; }
-      .pulse-icon { transform-origin: 0px 0px; animation: pulseScale 2.8s ease-in-out infinite; }
-      .wiggle-icon { transform-origin: 0px 0px; animation: tiltIcon 3.2s ease-in-out infinite; }
-      .card-stroke { animation: strokePulse 4s ease-in-out infinite; }
+      .label { font-family: 'Segoe UI', sans-serif; font-weight: 700; font-size: 15px; fill: #ecfdf5; }
+      .sublabel { font-family: 'Segoe UI', monospace; font-weight: 600; font-size: 11px; fill: #86efac; fill-opacity: 0.85; }
+      .f1 { animation: floatA 3.2s ease-in-out infinite; }
+      .f2 { animation: floatA 3.2s ease-in-out infinite 0.45s; }
+      .f3 { animation: floatA 3.2s ease-in-out infinite 0.9s; }
+      .f4 { animation: floatB 3.5s ease-in-out infinite 0.25s; }
+      .f5 { animation: floatB 3.5s ease-in-out infinite 0.7s; }
+      .f6 { animation: floatB 3.5s ease-in-out infinite 1.15s; }
+      .ring-spin { transform-origin: 0px 0px; animation: spin360 10s linear infinite; }
+      .pulse-icon { transform-origin: 0px 0px; animation: pulseScale 2.6s ease-in-out infinite; }
+      .wiggle-icon { transform-origin: 0px 0px; animation: tiltIcon 3s ease-in-out infinite; }
+      .card-stroke { animation: strokePulse 3.8s ease-in-out infinite; }
       @keyframes floatA {
         0%, 100% { transform: translateY(0px); }
         50% { transform: translateY(-7px); }
@@ -52,8 +50,8 @@
         50% { transform: scale(1.1); }
       }
       @keyframes tiltIcon {
-        0%, 100% { transform: rotate(-4deg); }
-        50% { transform: rotate(4deg); }
+        0%, 100% { transform: rotate(-5deg); }
+        50% { transform: rotate(5deg); }
       }
       @keyframes strokePulse {
         0%, 100% { stroke-opacity: 0.45; }
@@ -68,132 +66,98 @@
 
   <text x="460" y="34" text-anchor="middle" class="heading" filter="url(#glow)">⚡ ARSENAL &amp; ANIMATED TECH STACK ⚡</text>
 
-  <!-- ROW 1: Python, C++, Laravel, React Native -->
+  <!-- ROW 1 (3 centered cards): Python, C++, Laravel -->
   <!-- Card 1: Python -->
-  <g transform="translate(28, 56)">
+  <g transform="translate(36, 56)">
     <g class="f1">
-      <rect class="card-stroke" width="202" height="118" rx="14" fill="url(#cardBg)" stroke="#22c55e" stroke-width="1.4" />
-      <g transform="translate(101, 46)">
+      <rect class="card-stroke" width="268" height="118" rx="14" fill="url(#cardBg)" stroke="#22c55e" stroke-width="1.5" />
+      <g transform="translate(134, 46)">
+        <circle class="ring-spin" cx="0" cy="0" r="29" stroke="#22c55e" stroke-width="1.2" stroke-dasharray="10 8" stroke-opacity="0.5" fill="none" />
         <g class="pulse-icon" filter="url(#glow)">
-          <!-- Python Icon -->
           <path d="M-12 -20 C-12 -24 -6 -26 0 -26 C6 -26 12 -24 12 -18 L12 -8 L-2 -8 L-2 -5 L15 -5 C20 -5 22 -1 22 5 C22 11 19 15 14 15 L9 15 L9 8 C9 3 5 0 -1 0 L-12 0 C-17 0 -20 -3 -20 -8 L-20 -14 C-20 -18 -17 -20 -12 -20 Z" fill="#3776AB" />
           <path d="M12 20 C12 24 6 26 0 26 C-6 26 -12 24 -12 18 L-12 8 L2 8 L2 5 L-15 5 C-20 5 -22 1 -22 -5 C-22 -11 -19 -15 -14 -15 L-9 -15 L-9 -8 C-9 -3 -5 0 1 0 L12 0 C17 0 20 3 20 8 L20 14 C20 18 17 20 12 20 Z" fill="#FFD43B" />
           <circle cx="-5" cy="-17" r="2.2" fill="#ffffff" />
           <circle cx="5" cy="17" r="2.2" fill="#04110a" />
         </g>
       </g>
-      <text x="101" y="90" text-anchor="middle" class="label">Python</text>
-      <text x="101" y="106" text-anchor="middle" class="sublabel">Scripting &amp; AI</text>
+      <text x="134" y="90" text-anchor="middle" class="label">Python</text>
+      <text x="134" y="106" text-anchor="middle" class="sublabel">Programming &amp; Logic</text>
     </g>
   </g>
 
   <!-- Card 2: C++ -->
-  <g transform="translate(248, 56)">
+  <g transform="translate(326, 56)">
     <g class="f2">
-      <rect class="card-stroke" width="202" height="118" rx="14" fill="url(#cardBg)" stroke="#22c55e" stroke-width="1.4" />
-      <g transform="translate(101, 46)">
+      <rect class="card-stroke" width="268" height="118" rx="14" fill="url(#cardBg)" stroke="#22c55e" stroke-width="1.5" />
+      <g transform="translate(134, 46)">
+        <circle class="ring-spin" cx="0" cy="0" r="29" stroke="#22c55e" stroke-width="1.2" stroke-dasharray="10 8" stroke-opacity="0.5" fill="none" />
         <g class="wiggle-icon" filter="url(#glow)">
-          <!-- C++ Hexagon -->
-          <polygon points="0,-26 22,-13 22,13 0,26 -22,13 -22,-13" fill="#00599C" stroke="#60a5fa" stroke-width="1.5" />
-          <text x="-1" y="6" text-anchor="middle" font-family="Segoe UI, sans-serif" font-weight="900" font-size="16" fill="#ffffff">C++</text>
+          <polygon points="0,-24 21,-12 21,12 0,24 -21,12 -21,-12" fill="#00599C" stroke="#60a5fa" stroke-width="1.5" />
+          <text x="-1" y="6" text-anchor="middle" font-family="Segoe UI, sans-serif" font-weight="900" font-size="15" fill="#ffffff">C++</text>
         </g>
       </g>
-      <text x="101" y="90" text-anchor="middle" class="label">C++</text>
-      <text x="101" y="106" text-anchor="middle" class="sublabel">Algorithms &amp; Core</text>
+      <text x="134" y="90" text-anchor="middle" class="label">C++</text>
+      <text x="134" y="106" text-anchor="middle" class="sublabel">Algorithms &amp; Core</text>
     </g>
   </g>
 
   <!-- Card 3: Laravel -->
-  <g transform="translate(468, 56)">
+  <g transform="translate(616, 56)">
     <g class="f3">
-      <rect class="card-stroke" width="202" height="118" rx="14" fill="url(#cardBg)" stroke="#22c55e" stroke-width="1.4" />
-      <g transform="translate(101, 46)">
+      <rect class="card-stroke" width="268" height="118" rx="14" fill="url(#cardBg)" stroke="#22c55e" stroke-width="1.5" />
+      <g transform="translate(134, 46)">
+        <circle class="ring-spin" cx="0" cy="0" r="29" stroke="#22c55e" stroke-width="1.2" stroke-dasharray="10 8" stroke-opacity="0.5" fill="none" />
         <g class="pulse-icon" filter="url(#glow)">
-          <!-- Laravel Stylized Cube -->
-          <polygon points="-20,-18 -6,-25 8,-18 8,2 -6,9 -20,2" fill="none" stroke="#FF2D20" stroke-width="2.4" stroke-linejoin="round" />
-          <polygon points="-6,-11 8,-18 8,2 -6,9" fill="#FF2D20" fill-opacity="0.25" />
-          <polygon points="8,-5 22,-12 22,8 8,15 -6,8 -6,-2" fill="none" stroke="#FF2D20" stroke-width="2.4" stroke-linejoin="round" />
-          <line x1="-6" y1="9" x2="-6" y2="-11" stroke="#FF2D20" stroke-width="2" />
-          <line x1="-20" y1="-18" x2="-6" y2="-11" stroke="#FF2D20" stroke-width="2" />
+          <polygon points="-19,-17 -6,-23 7,-17 7,2 -6,8 -19,2" fill="none" stroke="#FF2D20" stroke-width="2.4" stroke-linejoin="round" />
+          <polygon points="-6,-10 7,-17 7,2 -6,8" fill="#FF2D20" fill-opacity="0.25" />
+          <polygon points="7,-4 20,-11 20,7 7,14 -6,7 -6,-2" fill="none" stroke="#FF2D20" stroke-width="2.4" stroke-linejoin="round" />
+          <line x1="-6" y1="8" x2="-6" y2="-10" stroke="#FF2D20" stroke-width="2" />
+          <line x1="-19" y1="-17" x2="-6" y2="-10" stroke="#FF2D20" stroke-width="2" />
         </g>
       </g>
-      <text x="101" y="90" text-anchor="middle" class="label">Laravel</text>
-      <text x="101" y="106" text-anchor="middle" class="sublabel">Full-Stack Web</text>
+      <text x="134" y="90" text-anchor="middle" class="label">Laravel</text>
+      <text x="134" y="106" text-anchor="middle" class="sublabel">Full-Stack Web</text>
     </g>
   </g>
 
-  <!-- Card 4: React Native (SPINNING ATOM!) -->
-  <g transform="translate(688, 56)">
+  <!-- ROW 2 (3 centered cards): PHP, MySQL, Git & GitHub -->
+  <!-- Card 4: PHP -->
+  <g transform="translate(36, 196)">
     <g class="f4">
-      <rect class="card-stroke" width="202" height="118" rx="14" fill="url(#cardBg)" stroke="#38bdf8" stroke-width="1.6" />
-      <g transform="translate(101, 46)">
-        <g class="spin-atom" filter="url(#glow)">
-          <ellipse cx="0" cy="0" rx="23" ry="9" stroke="#61DAFB" stroke-width="2.2" fill="none" />
-          <ellipse cx="0" cy="0" rx="23" ry="9" stroke="#61DAFB" stroke-width="2.2" fill="none" transform="rotate(60)" />
-          <ellipse cx="0" cy="0" rx="23" ry="9" stroke="#61DAFB" stroke-width="2.2" fill="none" transform="rotate(120)" />
-          <circle cx="0" cy="0" r="4.5" fill="#61DAFB" />
-        </g>
-      </g>
-      <text x="101" y="90" text-anchor="middle" class="label" fill="#7dd3fc">React Native</text>
-      <text x="101" y="106" text-anchor="middle" class="sublabel" fill="#38bdf8">Mobile Apps</text>
-    </g>
-  </g>
-
-  <!-- ROW 2: PHP, JavaScript, MySQL, Git & GitHub -->
-  <!-- Card 5: PHP -->
-  <g transform="translate(28, 196)">
-    <g class="f5">
-      <rect class="card-stroke" width="202" height="118" rx="14" fill="url(#cardBg)" stroke="#22c55e" stroke-width="1.3" />
-      <g transform="translate(101, 46)">
+      <rect class="card-stroke" width="268" height="118" rx="14" fill="url(#cardBg)" stroke="#22c55e" stroke-width="1.4" />
+      <g transform="translate(134, 46)">
         <g class="wiggle-icon" filter="url(#glow)">
           <ellipse cx="0" cy="0" rx="25" ry="15" fill="#777BB4" stroke="#c4b5fd" stroke-width="1.4" />
           <text x="0" y="5" text-anchor="middle" font-family="Segoe UI, sans-serif" font-weight="900" font-style="italic" font-size="14" fill="#ffffff">php</text>
         </g>
       </g>
-      <text x="101" y="90" text-anchor="middle" class="label">PHP</text>
-      <text x="101" y="106" text-anchor="middle" class="sublabel">Backend Engine</text>
+      <text x="134" y="90" text-anchor="middle" class="label">PHP</text>
+      <text x="134" y="106" text-anchor="middle" class="sublabel">Backend Engine</text>
     </g>
   </g>
 
-  <!-- Card 6: JavaScript -->
-  <g transform="translate(248, 196)">
-    <g class="f6">
-      <rect class="card-stroke" width="202" height="118" rx="14" fill="url(#cardBg)" stroke="#22c55e" stroke-width="1.3" />
-      <g transform="translate(101, 46)">
+  <!-- Card 5: MySQL -->
+  <g transform="translate(326, 196)">
+    <g class="f5">
+      <rect class="card-stroke" width="268" height="118" rx="14" fill="url(#cardBg)" stroke="#22c55e" stroke-width="1.4" />
+      <g transform="translate(134, 46)">
         <g class="pulse-icon" filter="url(#glow)">
-          <rect x="-20" y="-20" width="40" height="40" rx="7" fill="#F7DF1E" />
-          <text x="4" y="13" text-anchor="middle" font-family="Segoe UI, sans-serif" font-weight="900" font-size="20" fill="#111827">JS</text>
-        </g>
-      </g>
-      <text x="101" y="90" text-anchor="middle" class="label">JavaScript</text>
-      <text x="101" y="106" text-anchor="middle" class="sublabel">Web &amp; Mobile UI</text>
-    </g>
-  </g>
-
-  <!-- Card 7: MySQL -->
-  <g transform="translate(468, 196)">
-    <g class="f7">
-      <rect class="card-stroke" width="202" height="118" rx="14" fill="url(#cardBg)" stroke="#22c55e" stroke-width="1.3" />
-      <g transform="translate(101, 46)">
-        <g class="wiggle-icon" filter="url(#glow)">
-          <!-- Database Cylinder -->
           <ellipse cx="0" cy="-14" rx="19" ry="7" fill="#0ea5e9" stroke="#bae6fd" stroke-width="1.4" />
           <path d="M-19 -14 L-19 12 C-19 16 -10 19 0 19 C10 19 19 16 19 12 L19 -14" fill="#0369a1" stroke="#7dd3fc" stroke-width="1.4" />
           <path d="M-19 -2 C-19 2 -10 5 0 5 C10 5 19 2 19 -2" fill="none" stroke="#bae6fd" stroke-width="1.4" />
         </g>
       </g>
-      <text x="101" y="90" text-anchor="middle" class="label">MySQL</text>
-      <text x="101" y="106" text-anchor="middle" class="sublabel">Relational DB</text>
+      <text x="134" y="90" text-anchor="middle" class="label">MySQL</text>
+      <text x="134" y="106" text-anchor="middle" class="sublabel">Relational Database</text>
     </g>
   </g>
 
-  <!-- Card 8: Git & GitHub -->
-  <g transform="translate(688, 196)">
-    <g class="f8">
-      <rect class="card-stroke" width="202" height="118" rx="14" fill="url(#cardBg)" stroke="#22c55e" stroke-width="1.3" />
-      <g transform="translate(101, 46)">
-        <g class="pulse-icon" filter="url(#glow)">
-          <!-- Git Branch Icon -->
+  <!-- Card 6: Git & GitHub -->
+  <g transform="translate(616, 196)">
+    <g class="f6">
+      <rect class="card-stroke" width="268" height="118" rx="14" fill="url(#cardBg)" stroke="#22c55e" stroke-width="1.4" />
+      <g transform="translate(134, 46)">
+        <g class="wiggle-icon" filter="url(#glow)">
           <rect x="-18" y="-18" width="36" height="36" rx="8" fill="#F05032" transform="rotate(45)" />
           <circle cx="-6" cy="-7" r="3.5" fill="#ffffff" />
           <circle cx="-6" cy="8" r="3.5" fill="#ffffff" />
@@ -202,8 +166,8 @@
           <path d="M-6 -4 C-6 1 7 -3 7 2" fill="none" stroke="#ffffff" stroke-width="2.2" />
         </g>
       </g>
-      <text x="101" y="90" text-anchor="middle" class="label">Git &amp; GitHub</text>
-      <text x="101" y="106" text-anchor="middle" class="sublabel">Version Control</text>
+      <text x="134" y="90" text-anchor="middle" class="label">Git &amp; GitHub</text>
+      <text x="134" y="106" text-anchor="middle" class="sublabel">Version Control</text>
     </g>
   </g>
 </svg>

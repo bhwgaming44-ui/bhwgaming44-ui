@@ -7,7 +7,7 @@
 
 <!-- Animated Doomsday Emerald Typing SVG -->
 <a href="https://github.com/bhwgaming44-ui">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=3200&pause=900&color=4ADE80&center=true&vCenter=true&width=720&lines=MUHAMAD+IQBAL+%E2%80%94+SOFTWARE+DEVELOPER;LARAVEL+%E2%80%A2+PYTHON+%E2%80%A2+C%2B%2B+%E2%80%A2+REACT+NATIVE;BUILDING+SCALABLE+WEB+%26+MOBILE+SYSTEMS" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=3200&pause=900&color=4ADE80&center=true&vCenter=true&width=720&lines=MUHAMAD+IQBAL+%E2%80%94+SOFTWARE+DEVELOPER;PYTHON+%E2%80%A2+C%2B%2B+%E2%80%A2+LARAVEL+%E2%80%A2+PHP;BUILDING+SCALABLE+WEB+%26+INFORMATION+SYSTEMS" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -23,9 +23,9 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 Informatics student passionate about **Full-Stack Web Development**, **Mobile Apps (React Native)**, and **Software Engineering**.
-- ⚔️ Core arsenal: **Python**, **C++**, **Laravel**, and **React Native** — crafting reliable systems for education, healthcare, and business operations.
-- ⚡ Focused on clean architecture, responsive UI, and practical real-world software solutions.
+- 🎓 Informatics student passionate about **Web Development**, **Information Systems**, and **Software Engineering**.
+- ⚔️ Core arsenal: **Python**, **C++**, **Laravel**, **PHP**, and **MySQL** — crafting reliable systems for education, healthcare, and business operations.
+- ⚡ Focused on clean architecture, structured databases, and practical real-world software solutions.
 - 🤝 Open to collaboration, internships, and software development opportunities.
 
 ---
@@ -33,7 +33,7 @@
 ### 🛠️ Animated Tech Stack
 
 <div align="center">
-  <img src="./assets/doomsday-tech-stack.svg" alt="Animated Tech Stack — Python, C++, Laravel, React Native" width="100%" />
+  <img src="./assets/doomsday-tech-stack.svg" alt="Animated Tech Stack — Python, C++, Laravel, PHP, MySQL, Git" width="100%" />
 </div>
 
 ---
