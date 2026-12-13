@@ -1,12 +1,21 @@
 <div align="center">
 
-# Hi there, I'm Muhamad Iqbal 👋
+<!-- Avengers: Doomsday Animated Hero Banner -->
+<img src="./assets/doomsday-hero.svg" alt="Muhamad Iqbal — Avengers Doomsday Theme Banner" width="100%" />
 
-### Informatics Student & Software Developer | Laravel • Python • C++
+<br/><br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhamad%20Iqbal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhamad-iqbal-221675312/)
-[![Instagram](https://img.shields.io/badge/Instagram-@muhamad__iqbal231-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/muhamad_iqbal231)
-[![GitHub](https://img.shields.io/badge/GitHub-bhwgaming44--ui-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhwgaming44-ui)
+<!-- Animated Doomsday Emerald Typing SVG -->
+<a href="https://github.com/bhwgaming44-ui">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=3200&pause=900&color=4ADE80&center=true&vCenter=true&width=720&lines=MUHAMAD+IQBAL+%E2%80%94+SOFTWARE+DEVELOPER;LARAVEL+%E2%80%A2+PYTHON+%E2%80%A2+C%2B%2B+%E2%80%A2+REACT+NATIVE;BUILDING+SCALABLE+WEB+%26+MOBILE+SYSTEMS" alt="Typing SVG" />
+</a>
+
+<br/>
+
+<!-- Dark Emerald Social Badges -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhamad%20Iqbal-052e16?style=for-the-badge&logo=linkedin&logoColor=4ade80)](https://www.linkedin.com/in/muhamad-iqbal-221675312/)
+[![Instagram](https://img.shields.io/badge/Instagram-@muhamad__iqbal231-052e16?style=for-the-badge&logo=instagram&logoColor=4ade80)](https://www.instagram.com/muhamad_iqbal231)
+[![GitHub](https://img.shields.io/badge/GitHub-bhwgaming44--ui-052e16?style=for-the-badge&logo=github&logoColor=4ade80)](https://github.com/bhwgaming44-ui)
 
 </div>
 
@@ -14,34 +23,17 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 Informatics student passionate about **Web Development**, **Information Systems**, and **Software Engineering**.
-- 🚀 Experienced in building full-stack web applications using **Laravel** & **PHP**, as well as problem-solving and systems programming with **Python** and **C++**.
-- 💡 Focused on writing clean, structured code and delivering practical digital solutions for education, healthcare, and business operations.
+- 🎓 Informatics student passionate about **Full-Stack Web Development**, **Mobile Apps (React Native)**, and **Software Engineering**.
+- ⚔️ Core arsenal: **Python**, **C++**, **Laravel**, and **React Native** — crafting reliable systems for education, healthcare, and business operations.
+- ⚡ Focused on clean architecture, responsive UI, and practical real-world software solutions.
 - 🤝 Open to collaboration, internships, and software development opportunities.
 
 ---
 
-### 🛠️ Tech Stack & Programming Languages
+### 🛠️ Animated Tech Stack
 
-<div align="left">
-
-**Languages & Frameworks**
-<br/>
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Database & Tools**
-<br/>
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
+<div align="center">
+  <img src="./assets/doomsday-tech-stack.svg" alt="Animated Tech Stack — Python, C++, Laravel, React Native" width="100%" />
 </div>
 
 ---
@@ -50,16 +42,22 @@
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| [**Sistem Pembayaran SPP — SMP Muhammadiyah 3 Metro**](https://github.com/bhwgaming44-ui/sistem-spp-smp-muhammadiyah-3-metro-) | Web-based school tuition (SPP) payment management system integrated with an online payment gateway. | `Laravel` `PHP` `Blade` `MySQL` |
-| [**Sistem Informasi Pemesanan Jasa Percetakan — CV Nekad Romo**](https://github.com/bhwgaming44-ui/skirpsi-sistem-informasi-pemesanan-jasa-percetakan-pada-cv-nekad-romo-kota-metro-berbasis-web-UTS-) | Online ordering and management information system for printing services at CV Nekad Romo Kota Metro. ([Live Demo](https://skirpsi-sistem-informasi-pemesanan.vercel.app/)) | `Laravel` `PHP` `Blade` `MySQL` |
-| [**SIM-PMB — Sistem Manajemen Catatan Pasien**](https://github.com/bhwgaming44-ui/Catatan-pasien-yang-rapi-pelayanan-yang-lebih-tenang) | Digital patient medical record system designed for structured documentation and smoother healthcare services. | `Laravel` `PHP` `Blade` `MySQL` |
-| [**Koma Mart (KOPMA) E-Commerce**](https://github.com/bhwgaming44-ui/tugas-1-basis-data-lanjut-koma-mart-Muhamad-Iqbal-NPM-24430006) | Web-based retail store application for managing products, transactions, QRIS payments, and inventory database. | `Laravel` `PHP` `Blade` `MySQL` |
+| [**Sistem Pembayaran SPP — SMP Muhammadiyah 3 Metro**](https://github.com/bhwgaming44-ui/sistem-spp-smp-muhammadiyah-3-metro-) | Web-based school tuition (SPP) payment management system integrated with an online payment gateway. | `Laravel` `PHP` `Blade` `MySQL` `Docker` |
+| [**Sistem Informasi Pemesanan Jasa Percetakan — CV Nekad Romo**](https://github.com/bhwgaming44-ui/skirpsi-sistem-informasi-pemesanan-jasa-percetakan-pada-cv-nekad-romo-kota-metro-berbasis-web-UTS-) · [**Live Demo**](https://skirpsi-sistem-informasi-pemesanan.vercel.app/) | Online ordering and management information system for printing services at CV Nekad Romo Kota Metro with Midtrans Snap. | `Laravel` `PHP` `Tailwind` `Midtrans` |
+| [**SIM-PMB — Sistem Manajemen Catatan Pasien**](https://github.com/bhwgaming44-ui/Catatan-pasien-yang-rapi-pelayanan-yang-lebih-tenang) | Electronic medical records & patient management system (Praktik Mandiri Bidan) for structured clinical services. | `Laravel` `PHP` `Blade` `MySQL` |
+| [**Koma Mart (KOPMA) E-Commerce**](https://github.com/bhwgaming44-ui/tugas-1-basis-data-lanjut-koma-mart-Muhamad-Iqbal-NPM-24430006) | Web-based retail store, inventory, and QRIS payment management application. | `Laravel` `PHP` `Blade` `MySQL` |
 
 ---
 
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=bhwgaming44-ui&show_icons=true&theme=tokyonight&hide_border=true" alt="Muhamad Iqbal GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhwgaming44-ui&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=bhwgaming44-ui&show_icons=true&bg_color=040c07&title_color=4ade80&icon_color=22c55e&text_color=d1fae5&border_color=14532d" alt="Muhamad Iqbal GitHub Stats" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhwgaming44-ui&layout=compact&bg_color=040c07&title_color=4ade80&text_color=d1fae5&border_color=14532d" alt="Top Languages" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/doomsday-footer.svg" alt="Doomsday Animated Footer" width="100%" />
 </div>
