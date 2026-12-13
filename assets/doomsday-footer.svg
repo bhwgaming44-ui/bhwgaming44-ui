@@ -1,0 +1,37 @@
+<svg width="1024" height="110" viewBox="0 0 1024 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="footClip">
+      <rect width="1024" height="110" rx="14" />
+    </clipPath>
+    <linearGradient id="footBg" x1="0" y1="0" x2="1024" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#030a06" />
+      <stop offset="50%" stop-color="#062013" />
+      <stop offset="100%" stop-color="#030a06" />
+    </linearGradient>
+    <linearGradient id="wave1" x1="0" y1="0" x2="1024" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14532d" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#22c55e" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#14532d" stop-opacity="0.55" />
+    </linearGradient>
+    <style>
+      .w1 { animation: shift1 7s ease-in-out infinite alternate; }
+      .w2 { animation: shift2 9s ease-in-out infinite alternate; }
+      .ft { font-family: 'Segoe UI', monospace; font-weight: 700; font-size: 13px; letter-spacing: 3px; fill: #86efac; }
+      @keyframes shift1 {
+        0% { transform: translateX(-30px); }
+        100% { transform: translateX(30px); }
+      }
+      @keyframes shift2 {
+        0% { transform: translateX(25px); }
+        100% { transform: translateX(-25px); }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#footClip)">
+    <rect width="1024" height="110" fill="url(#footBg)" />
+    <path class="w1" d="M-60 65 Q 160 25, 380 65 T 820 65 T 1120 65 L 1120 120 L -60 120 Z" fill="url(#wave1)" />
+    <path class="w2" d="M-60 78 Q 200 45, 460 78 T 940 78 T 1120 78 L 1120 120 L -60 120 Z" fill="#166534" fill-opacity="0.45" />
+    <text x="512" y="54" text-anchor="middle" class="ft">⚡ MUHAMAD IQBAL — FORGING CODE IN THE DOOMSDAY REALM ⚡</text>
+    <rect x="1" y="1" width="1022" height="108" rx="13" stroke="#166534" stroke-width="1.5" fill="none" />
+  </g>
+</svg>
