@@ -51,9 +51,9 @@
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | [**Sistem Pembayaran SPP — SMP Muhammadiyah 3 Metro**](https://github.com/bhwgaming44-ui/sistem-spp-smp-muhammadiyah-3-metro-) | Web-based school tuition (SPP) payment management system integrated with an online payment gateway. | `Laravel` `PHP` `Blade` `MySQL` |
-| [**Sistem Informasi Pemesanan Jasa Percetakan — CV Nekad Romo**](https://github.com/bhwgaming44-ui/skirpsi-sistem-informasi-pemesanan-jasa-percetakan-pada-cv-nekad-romo-kota-metro-berbasis-web-UTS-) | Online ordering and management information system for printing services at CV Nekad Romo Kota Metro. | `Laravel` `PHP` `Blade` `MySQL` |
-| [**Sistem Manajemen Catatan Pasien**](https://github.com/bhwgaming44-ui/Catatan-pasien-yang-rapi-pelayanan-yang-lebih-tenang) | Digital patient medical record system designed for structured documentation and smoother healthcare services. | `Laravel` `PHP` `Blade` `MySQL` |
-| [**Koma Mart (KOPMA) E-Commerce**](https://github.com/bhwgaming44-ui/tugas-1-basis-data-lanjut-koma-mart-Muhamad-Iqbal-NPM-24430006) | Web-based retail store application for managing products, transactions, and inventory database. | `PHP` `MySQL` `HTML/CSS` |
+| [**Sistem Informasi Pemesanan Jasa Percetakan — CV Nekad Romo**](https://github.com/bhwgaming44-ui/skirpsi-sistem-informasi-pemesanan-jasa-percetakan-pada-cv-nekad-romo-kota-metro-berbasis-web-UTS-) | Online ordering and management information system for printing services at CV Nekad Romo Kota Metro. ([Live Demo](https://skirpsi-sistem-informasi-pemesanan.vercel.app/)) | `Laravel` `PHP` `Blade` `MySQL` |
+| [**SIM-PMB — Sistem Manajemen Catatan Pasien**](https://github.com/bhwgaming44-ui/Catatan-pasien-yang-rapi-pelayanan-yang-lebih-tenang) | Digital patient medical record system designed for structured documentation and smoother healthcare services. | `Laravel` `PHP` `Blade` `MySQL` |
+| [**Koma Mart (KOPMA) E-Commerce**](https://github.com/bhwgaming44-ui/tugas-1-basis-data-lanjut-koma-mart-Muhamad-Iqbal-NPM-24430006) | Web-based retail store application for managing products, transactions, QRIS payments, and inventory database. | `Laravel` `PHP` `Blade` `MySQL` |
 
 ---
 
